@@ -17,8 +17,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-    <script src="theme.js?v=20261123"></script>
-    <link rel="stylesheet" href="homepage.css?v=20261124-metrics">
+    <script src="theme.js?v=20261201"></script>
+    <link rel="stylesheet" href="homepage.css?v=20261201-theme">
     <script src="script.js?v=20261124-metrics" defer></script>
 </head>
 <body class="homepage-simple">
@@ -34,7 +34,11 @@
           <a href="#publications">Publications</a>
           <a href="#contact">Contact</a>
         </nav>
-        <button type="button" class="ah-theme-toggle" hidden><span>Night</span></button>
+        <select class="ah-theme-select" aria-label="Color theme" title="Color theme" hidden>
+          <option value="system">System</option>
+          <option value="light">Day</option>
+          <option value="dark">Night</option>
+        </select>
       </div>
       <header class="ah-intro" id="homepage">
         <div class="ah-intro-copy">

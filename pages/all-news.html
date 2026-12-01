@@ -15,8 +15,8 @@
     </script>
     <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32x32.png">
     <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
-    <script src="../theme.js?v=20261123"></script>
-    <link rel="stylesheet" href="../homepage.css?v=20261124-metrics">
+    <script src="../theme.js?v=20261201"></script>
+    <link rel="stylesheet" href="../homepage.css?v=20261201-theme">
     <script src="../script.js?v=20261124-metrics" defer></script>
 </head>
 <body class="academic-simple">
@@ -30,7 +30,11 @@
             <a href="all-news.html" aria-current="page">News</a>
             <a href="all-publications.html">Publications</a>
           </nav>
-          <button type="button" class="ah-theme-toggle" hidden><span>Night</span></button>
+          <select class="ah-theme-select" aria-label="Color theme" title="Color theme" hidden>
+            <option value="system">System</option>
+            <option value="light">Day</option>
+            <option value="dark">Night</option>
+          </select>
         </div>
         <main id="all-news">
           <header class="ah-archive-header"><h1>All News &amp; Updates</h1></header>

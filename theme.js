@@ -2,36 +2,35 @@
     const key = 'yofuria-color-theme';
     const system = window.matchMedia('(prefers-color-scheme: dark)');
     const root = document.documentElement;
-    let preference = null;
-    let button;
+    let preference = 'system';
+    let select;
 
-    try {
-        preference = window.localStorage.getItem(key);
-    } catch {
-        // The switch can still work for this page when storage is unavailable.
-    }
-
-    function applyTheme() {
-        const dark = preference === 'dark' || (preference !== 'light' && system.matches);
-        root.dataset.theme = dark ? 'dark' : 'light';
-        if (button) {
-            const next = dark ? 'Day' : 'Night';
-            button.querySelector('span').textContent = next;
-            button.title = 'Switch to ' + next.toLowerCase() + ' mode';
-            button.setAttribute('aria-label', button.title);
+    function readPreference() {
+        try {
+            const saved = window.localStorage.getItem(key);
+            preference = saved === 'light' || saved === 'dark' ? saved : 'system';
+        } catch {
+            // Keep the in-memory preference when storage is unavailable.
         }
     }
 
+    function applyTheme() {
+        const dark = preference === 'dark' || (preference === 'system' && system.matches);
+        root.dataset.theme = dark ? 'dark' : 'light';
+        if (select) select.value = preference;
+    }
+
     // Set the palette in the head so navigation doesn't flash the other theme.
+    readPreference();
     applyTheme();
 
     document.addEventListener('DOMContentLoaded', () => {
-        button = document.querySelector('.ah-theme-toggle');
-        if (!button) return;
+        select = document.querySelector('.ah-theme-select');
+        if (!select) return;
         applyTheme();
-        button.hidden = false;
-        button.addEventListener('click', () => {
-            preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        select.hidden = false;
+        select.addEventListener('change', () => {
+            preference = select.value;
             applyTheme();
             try {
                 window.localStorage.setItem(key, preference);
@@ -44,7 +43,13 @@
     system.addEventListener('change', applyTheme);
     window.addEventListener('storage', event => {
         if (event.key === key || event.key === null) {
-            preference = event.newValue;
+            readPreference();
+            applyTheme();
+        }
+    });
+    window.addEventListener('pageshow', event => {
+        if (event.persisted) {
+            readPreference();
             applyTheme();
         }
     });

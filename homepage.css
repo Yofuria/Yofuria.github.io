@@ -58,12 +58,8 @@
   }
   #academic-homepage .ah-nav { display: flex; align-items: center; min-width: 0; min-height: 34px; gap: 0 24px; flex-wrap: wrap; font-size: 13px; }
   #academic-homepage .ah-nav a { color: var(--ah-muted); }
-  #academic-homepage .ah-theme-toggle:not([hidden]) {
-    display: inline-flex;
+  #academic-homepage .ah-theme-select {
     flex: none;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
     min-width: 78px;
     min-height: 34px;
     padding: 3px 12px;
@@ -76,9 +72,7 @@
     line-height: 1;
     cursor: pointer;
   }
-  #academic-homepage .ah-theme-toggle::before { content: "☾"; font: 22px/1 "Apple Symbols", "Segoe UI Symbol", sans-serif; }
-  :root[data-theme="dark"] #academic-homepage .ah-theme-toggle::before { content: "☼"; }
-  #academic-homepage .ah-theme-toggle:hover { background: var(--ah-surface); color: var(--ah-ink); border-color: var(--ah-muted); }
+  #academic-homepage .ah-theme-select:hover { background-color: var(--ah-surface); color: var(--ah-ink); border-color: var(--ah-muted); }
   #academic-homepage .ah-topbar :focus-visible { outline: 2px solid var(--ah-link); outline-offset: 3px; }
   #academic-homepage .ah-intro { display: flex; align-items: stretch; justify-content: space-between; gap: 24px; }
   #academic-homepage .ah-intro-copy { flex: 1; min-width: 0; }
@@ -151,11 +145,10 @@
     #academic-homepage .ah-page { padding-left: 18px; padding-right: 18px; }
     #academic-homepage .ah-page h1 { font-size: 25px; }
     #academic-homepage .ah-nav { min-height: 44px; font-size: 12px; }
-    #academic-homepage .ah-theme-toggle:not([hidden]) { min-width: 44px; min-height: 44px; padding-inline: 0; }
-    #academic-homepage .ah-theme-toggle span { display: none; }
+    #academic-homepage .ah-theme-select { min-height: 44px; padding-inline: 6px; }
   }
   @media (pointer: coarse) {
-    #academic-homepage .ah-theme-toggle:not([hidden]) { min-height: 44px; }
+    #academic-homepage .ah-theme-select { min-height: 44px; }
     #academic-homepage .ah-nav a,
     #academic-homepage .ah-profile-links a,
     #academic-homepage .ah-resources a,
