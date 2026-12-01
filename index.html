@@ -17,8 +17,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-    <script src="theme.js?v=20261201"></script>
-    <link rel="stylesheet" href="homepage.css?v=20261201-theme">
+    <script src="theme.js?v=20261201-icons"></script>
+    <link rel="stylesheet" href="homepage.css?v=20261201-icons">
     <script src="script.js?v=20261124-metrics" defer></script>
 </head>
 <body class="homepage-simple">
@@ -34,11 +34,20 @@
           <a href="#publications">Publications</a>
           <a href="#contact">Contact</a>
         </nav>
-        <select class="ah-theme-select" aria-label="Color theme" title="Color theme" hidden>
-          <option value="system">System</option>
-          <option value="light">Day</option>
-          <option value="dark">Night</option>
-        </select>
+        <div class="ah-theme-picker" role="radiogroup" aria-label="Color theme" hidden>
+          <label title="Follow system theme">
+            <input type="radio" name="color-theme" value="system" aria-label="Follow system theme" checked>
+            <svg aria-hidden="true" focusable="false"><use href="assets/icons/theme.svg#system"></use></svg>
+          </label>
+          <label title="Day mode">
+            <input type="radio" name="color-theme" value="light" aria-label="Day mode">
+            <svg aria-hidden="true" focusable="false"><use href="assets/icons/theme.svg#light"></use></svg>
+          </label>
+          <label title="Night mode">
+            <input type="radio" name="color-theme" value="dark" aria-label="Night mode">
+            <svg aria-hidden="true" focusable="false"><use href="assets/icons/theme.svg#dark"></use></svg>
+          </label>
+        </div>
       </div>
       <header class="ah-intro" id="homepage">
         <div class="ah-intro-copy">

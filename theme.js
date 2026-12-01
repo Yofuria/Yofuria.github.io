@@ -3,7 +3,7 @@
     const system = window.matchMedia('(prefers-color-scheme: dark)');
     const root = document.documentElement;
     let preference = 'system';
-    let select;
+    let picker;
 
     function readPreference() {
         try {
@@ -17,7 +17,7 @@
     function applyTheme() {
         const dark = preference === 'dark' || (preference === 'system' && system.matches);
         root.dataset.theme = dark ? 'dark' : 'light';
-        if (select) select.value = preference;
+        if (picker) picker.querySelector(`input[value="${preference}"]`).checked = true;
     }
 
     // Set the palette in the head so navigation doesn't flash the other theme.
@@ -25,12 +25,12 @@
     applyTheme();
 
     document.addEventListener('DOMContentLoaded', () => {
-        select = document.querySelector('.ah-theme-select');
-        if (!select) return;
+        picker = document.querySelector('.ah-theme-picker');
+        if (!picker) return;
         applyTheme();
-        select.hidden = false;
-        select.addEventListener('change', () => {
-            preference = select.value;
+        picker.hidden = false;
+        picker.addEventListener('change', event => {
+            preference = event.target.value;
             applyTheme();
             try {
                 window.localStorage.setItem(key, preference);

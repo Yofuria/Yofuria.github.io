@@ -58,21 +58,44 @@
   }
   #academic-homepage .ah-nav { display: flex; align-items: center; min-width: 0; min-height: 34px; gap: 0 24px; flex-wrap: wrap; font-size: 13px; }
   #academic-homepage .ah-nav a { color: var(--ah-muted); }
-  #academic-homepage .ah-theme-select {
+  #academic-homepage .ah-theme-picker:not([hidden]) {
+    display: inline-flex;
     flex: none;
-    min-width: 78px;
-    min-height: 34px;
-    padding: 3px 12px;
+    align-items: center;
+    padding: 2px;
     border: 1px solid var(--ah-rule);
     border-radius: 999px;
-    background: transparent;
     color: var(--ah-muted);
-    font: inherit;
-    font-size: 13px;
-    line-height: 1;
+  }
+  #academic-homepage .ah-theme-picker label { position: relative; display: block; width: 30px; height: 30px; }
+  #academic-homepage .ah-theme-picker input {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
     cursor: pointer;
   }
-  #academic-homepage .ah-theme-select:hover { background-color: var(--ah-surface); color: var(--ah-ink); border-color: var(--ah-muted); }
+  #academic-homepage .ah-theme-picker svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 7px;
+    border-radius: 50%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  #academic-homepage .ah-theme-picker input:hover + svg { background: var(--ah-surface); color: var(--ah-ink); }
+  #academic-homepage .ah-theme-picker input:checked + svg { background: var(--ah-ink); color: var(--ah-paper); }
+  #academic-homepage .ah-theme-picker input:focus-visible + svg { outline: 2px solid var(--ah-link); outline-offset: 1px; }
+  @media (forced-colors: active) {
+    #academic-homepage .ah-theme-picker input:checked + svg { outline: 2px solid Highlight; outline-offset: -2px; }
+  }
   #academic-homepage .ah-topbar :focus-visible { outline: 2px solid var(--ah-link); outline-offset: 3px; }
   #academic-homepage .ah-intro { display: flex; align-items: stretch; justify-content: space-between; gap: 24px; }
   #academic-homepage .ah-intro-copy { flex: 1; min-width: 0; }
@@ -145,10 +168,10 @@
     #academic-homepage .ah-page { padding-left: 18px; padding-right: 18px; }
     #academic-homepage .ah-page h1 { font-size: 25px; }
     #academic-homepage .ah-nav { min-height: 44px; font-size: 12px; }
-    #academic-homepage .ah-theme-select { min-height: 44px; padding-inline: 6px; }
   }
   @media (pointer: coarse) {
-    #academic-homepage .ah-theme-select { min-height: 44px; }
+    #academic-homepage .ah-theme-picker label { width: 44px; height: 44px; }
+    #academic-homepage .ah-theme-picker svg { padding: 13px; }
     #academic-homepage .ah-nav a,
     #academic-homepage .ah-profile-links a,
     #academic-homepage .ah-resources a,
