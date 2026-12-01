@@ -18,6 +18,24 @@
     --ah-rule: #4d443a;
     --ah-link: #e7b28a;
 }
+.theme-reveal::view-transition { pointer-events: none; }
+.theme-reveal::view-transition-old(root),
+.theme-reveal::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+}
+@media (prefers-reduced-motion: no-preference) {
+    .theme-reveal::view-transition-new(root) {
+        animation: reveal-palette 800ms cubic-bezier(.4, 0, .25, 1) both;
+    }
+    @keyframes reveal-palette {
+        from { clip-path: circle(0px at var(--theme-origin)); }
+        to { clip-path: circle(var(--theme-radius) at var(--theme-origin)); }
+    }
+    .theme-fade body, .theme-fade .ah-page, .theme-fade .ah-topbar {
+        transition: background-color 450ms ease, color 450ms ease;
+    }
+}
 #academic-homepage .ah-page {
     --ah-gap: 36px;
     box-sizing: border-box;
