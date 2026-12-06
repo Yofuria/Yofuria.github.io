@@ -1,6 +1,7 @@
 [
   {
     "title": "RSIHub: A Composable Framework for Agent-Evolution Methods",
+    "summary": "RSIHub compares agent-evolution methods under the same evaluator and tracks which changes to prompts, tools, or orchestration transfer to held-out tasks.",
     "authors": "Zimu Wang*, <strong>Xiaobo Wang*</strong>, Siyu Ye*, Jiaqi Li*, Silin Chen, Yuling Shi, Ruobing Wang, Jingjing Zhang, Chaofan Wang, Kai Wu, Mengnan Qi, Kai Cai, Xiaodong Gu, Zilong Zheng",
     "type": "accepted",
     "isFirstAuthor": true,
@@ -19,6 +20,7 @@
   },
   {
     "title": "PoliCon: Evaluating LLMs on Achieving Diverse Political Consensus Objectives",
+    "summary": "PoliCon uses European Parliament deliberations to test whether language models can draft resolutions that win support from parties with different positions and voting power.",
     "authors": "Zhaowei Zhang, <strong>Xiaobo Wang</strong>, Minghua Yi, Mengmeng Wang, Fengshuo Bai, Zilong Zheng, Yipeng Kang, Yaodong Yang",
     "type": "accepted",
     "isFirstAuthor": false,
@@ -36,6 +38,7 @@
   },
   {
     "title": "The AI Hippocampus: How Far are We From Human Memory?",
+    "summary": "This survey compares how language and multimodal models store knowledge in their weights, retrieve it from external stores, and manage memory as agents.",
     "authors": "Zixia Jia, Jiaqi Li, Yipeng Kang, Yuxuan Wang, Tong Wu, Quansen Wang, <strong>Xiaobo Wang</strong>, Shuyi Zhang, Junzhe Shen, Qing Li, Siyuan Qi, Yitao Liang, Di He, Zilong Zheng, Song-Chun Zhu",
     "type": "accepted",
     "isFirstAuthor": false,
@@ -51,6 +54,7 @@
   },
   {
     "title": "Beneath the Surface: What We Overlook When We Talk About Agent Evolution",
+    "summary": "Across 16 evolved agent harnesses, each solved some new tasks and lost some it previously solved. The study traces these trade-offs across banking and coding tasks.",
     "authors": "<strong>Xiaobo Wang*</strong>, Zimu Wang*, Siyu Ye*, Jiaqi Li*, Min Tang, Jun Bai, Yuling Shi, Ruobing Wang, Jingjing Zhang, Chaofan Wang, Kai Wu, Mengnan Qi, Kai Cai, Xiaodong Gu, Qi Liu, Zilong Zheng",
     "type": "preprint",
     "isFirstAuthor": true,
@@ -66,6 +70,7 @@
   },
   {
     "title": "The Flip Side of RLHF: On-Policy Feedback for Reward Model Self-Supervised Improvement",
+    "summary": "SAVE trains a reward model on the current policy’s responses by comparing each reward with a prompt-specific value estimate to derive preference feedback.",
     "authors": "<strong>Xiaobo Wang</strong>, Tong Wu, Min Tang, Jiaqi Li, Qi Liu, Zilong Zheng",
     "type": "preprint",
     "isFirstAuthor": true,
@@ -82,6 +87,7 @@
   },
   {
     "title": "Adaptive Preference Optimization with Uncertainty-aware Utility Anchor",
+    "summary": "UAPO uses a utility anchor to model uncertainty in preference annotations, allowing offline language model alignment with unpaired feedback.",
     "authors": "<strong>Xiaobo Wang</strong>, Zixia Jia, Jiaqi Li, Qi Liu, Zilong Zheng",
     "type": "accepted",
     "isFirstAuthor": true,
@@ -97,6 +103,7 @@
   },
   {
     "title": "RAM: Towards an Ever-Improving Memory System by Learning from Communications",
+    "summary": "RAM updates a retrieval-augmented memory from user feedback and tests whether those updates help answer multi-hop questions and questions with false premises.",
     "authors": "Jiaqi Li*, <strong>Xiaobo Wang*</strong>, Wentao Ding, Zihao Wang, Yipeng Kang, Zixia Jia, Zilong Zheng",
     "type": "preprint",
     "isFirstAuthor": true,
@@ -112,6 +119,7 @@
   },
   {
     "title": "ReflectEvo: Improving Meta Introspection of Small LLMs by Learning Self-Reflection",
+    "summary": "ReflectEvo trains small language models on their own written reflections and studies how that training helps them locate and correct reasoning errors.",
     "authors": "Jiaqi Li, Xinyi Dong, Yang Liu, Zhizhuo Yang, Quansen Wang, <strong>Xiaobo Wang</strong>, SongChun Zhu, Zixia Jia, Zilong Zheng",
     "type": "accepted",
     "isFirstAuthor": false,
@@ -127,6 +135,7 @@
   },
   {
     "title": "In-Context Editing: Learning Knowledge from Self-Induced Distributions",
+    "summary": "ICE edits a language model by teaching it to reproduce, without the supplied context, the output distribution it would produce with the new knowledge in context.",
     "authors": "Siyuan Qi*, Bangcheng Yang*, Kailin Jiang*, <strong>Xiaobo Wang</strong>, Jiaqi Li, Yifan Zhong, Yaodong Yang, Zilong Zheng",
     "type": "accepted",
     "isFirstAuthor": false,

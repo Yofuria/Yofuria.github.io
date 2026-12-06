@@ -18,7 +18,7 @@ A static academic website with a single-column layout, built with HTML, CSS, Jav
 | `script.js` | Shared JSON loading, publication filters, links, and current year |
 | `assets/`, `images/` | Profile image, institution logos, publication assets, and favicons |
 
-Keep publication and news content in the JSON files so that the homepage and archives stay in sync. Keep news in newest-first order. When a shared stylesheet or script changes, update its version in every HTML file that loads it.
+Keep publication and news content in the JSON files so that the homepage and archives stay in sync. After editing publications, run `python3 scripts/render_publication_index.py` and commit the regenerated homepage and archive. This makes the titles, links, and archive summaries readable before JavaScript runs. Keep news in newest-first order. When a shared stylesheet or script changes, update its version in every HTML file that loads it.
 
 ## Preview locally
 

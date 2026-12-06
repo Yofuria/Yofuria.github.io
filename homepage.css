@@ -200,7 +200,8 @@ body { margin: 0; background: var(--ah-paper); color: var(--ah-ink); }
 .skip-link:focus { top: 0.25rem; z-index: 2; }
 #academic-homepage .pub-list-ul { list-style: none; margin: 0; padding: 0; }
 #academic-homepage .pub-list-item { padding: 17px 0; border-bottom: 1px solid var(--ah-rule); }
-#academic-homepage .pub-title-text { color: var(--ah-ink); font-size: 16px; font-weight: 500; line-height: 1.6; }
+#academic-homepage .ah-page .pub-title-text { color: var(--ah-ink); font-size: 16px; font-weight: 500; line-height: 1.6; }
+#academic-homepage .ah-page .pub-summary { margin: 4px 0; font-size: 14px; }
 #academic-homepage .pub-line-2 { margin: 5px 0; color: var(--ah-muted); font-size: 14px; }
 #academic-homepage .pub-line-3 { margin: 4px 0; font-size: 14px; }
 #academic-homepage .pub-venue-inline-tag::before { content: " · "; }

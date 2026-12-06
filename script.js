@@ -238,10 +238,6 @@ function loadPublications() {
         })
         .catch(error => {
             console.error('Error loading publications data:', error);
-            const container = featuredContainer || preprintContainer || allContainer;
-            if (container) {
-                container.innerHTML = '<p>Failed to load publications.</p>';
-            }
         });
 }
 
@@ -325,7 +321,7 @@ function renderAllPublications(container, publications) {
         const list = document.createElement('ul');
         list.className = 'pub-list-ul';
         items.forEach(pub => {
-            list.appendChild(createPublicationItem(pub));
+            list.appendChild(createPublicationItem(pub, true));
         });
 
         group.appendChild(list);
@@ -333,7 +329,7 @@ function renderAllPublications(container, publications) {
     });
 }
 
-function createPublicationItem(pub) {
+function createPublicationItem(pub, showSummary = false) {
     const simplePage = document.body.matches('.homepage-simple, .academic-simple');
     const item = document.createElement('li');
     item.className = simplePage ? 'pub-list-item' : 'pub-list-item with-thumbnail-expanded';
@@ -344,7 +340,9 @@ function createPublicationItem(pub) {
     const line1 = document.createElement('div');
     line1.className = 'pub-line-1';
 
-    const title = document.createElement('span');
+    const paper = pub.tags?.find(tag => tag.text === 'Paper' && hasUsableLink(tag.link));
+    const title = document.createElement(paper ? 'a' : 'span');
+    if (paper) title.href = normalizeAssetPath(paper.link);
     title.className = 'pub-title-text';
     title.textContent = pub.displayTitle || pub.title || 'Untitled Publication';
     line1.appendChild(title);
@@ -391,12 +389,20 @@ function createPublicationItem(pub) {
 
     content.appendChild(line3);
 
+    if (showSummary && pub.summary) {
+        const summary = document.createElement('p');
+        summary.className = 'pub-summary';
+        summary.textContent = pub.summary;
+        content.appendChild(summary);
+    }
+
     if (pub.tags && Array.isArray(pub.tags)) {
         const line4 = document.createElement('div');
         line4.className = 'pub-line-4';
 
         pub.tags.forEach(tag => {
-            const label = tag.text === 'Paper' ? 'PDF' : (tag.text || 'Link');
+            const arxivAbstract = tag.text === 'Paper' && tag.link?.startsWith('https://arxiv.org/abs/');
+            const label = arxivAbstract ? 'arXiv' : (tag.text || 'Link');
             const usableLink = hasUsableLink(tag.link);
 
             const button = document.createElement(usableLink ? 'a' : 'span');
