@@ -23,8 +23,8 @@
   <meta name="citation_author" content="Zilong Zheng">
   <meta name="citation_publication_date" content="2026/11/05">
   <meta name="citation_doi" content="10.48550/arXiv.2611.07624">
-  <title>Beneath the Surface | RSI Evaluation for Agent Harnesses</title>
-  <meta name="description" content="A task-level RSI evaluation of language-model agents measures gains and regressions after harness evolution, deployment cost, and transfer to new tasks.">
+  <title>Recursive Self-Improvement Evaluation | Beneath the Surface</title>
+  <meta name="description" content="How should we evaluate a self-improving agent? Beneath the Surface tracks task coverage, reliability, cost, and transfer across 16 evolved agent harnesses.">
   <link rel="canonical" href="https://yofuria.github.io/projects/beneath-the-surface/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Beneath the Surface: What We Overlook When We Talk About Agent Evolution">
@@ -112,15 +112,15 @@
           </header>
 
           <section class="ah-section" id="rsi-evaluation">
-            <h2>RSI evaluation at the task level</h2>
-            <p>When an agent’s score rises after its harness evolves, what has improved? We evaluate recursive self-improvement (RSI) by tracking which tasks each agent can solve before and after evolution. Repeated trials measure reliability, while held-out tasks test whether gains transfer.</p>
+            <h2>Recursive self-improvement evaluation at the task level</h2>
+            <p>When an agent’s score rises after its harness evolves, what has improved? Our RSI evaluation gives the starting and evolved agents eight attempts at each task. The fraction of successful attempts measures reliability. Comparing the sets of tasks solved at least once reveals which capabilities the agent gained or lost.</p>
             <p>For example, after HyperAgents evolved a MiniSWE harness, its average success rate on τ³-Banking rose from 27.4% to 32.6%. That increase included both gains and regressions.</p>
             <dl class="coverage-example">
               <div><dt>Average success gain</dt><dd>+5.2 <abbr title="percentage points">pp</abbr></dd></div>
               <div><dt>Newly covered tasks</dt><dd>13</dd></div>
               <div><dt>Previously covered tasks lost</dt><dd>10</dd></div>
             </dl>
-            <p>We count a task as covered when the agent solves it at least once in eight attempts. All 16 evolved agents in our comparison gained coverage on some tasks and lost it on others. <a href="https://arxiv.org/html/2611.07624v1#S4.F2">See the task-level results.</a></p>
+            <p>All 16 evolved agents gained coverage on some tasks and lost it on others. We also measured the cost of each attempt and tested the agents on a second benchmark to see which gains transferred. <a href="https://arxiv.org/html/2611.07624v1#S4.F2">See the task-level results.</a></p>
           </section>
 
           <section class="ah-section">

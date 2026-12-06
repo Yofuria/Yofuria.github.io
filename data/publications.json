@@ -54,7 +54,7 @@
   },
   {
     "title": "Beneath the Surface: What We Overlook When We Talk About Agent Evolution",
-    "summary": "This task-level RSI evaluation measures reliability, cost, and transfer across banking and coding tasks. All 16 evolved agent harnesses solved some new tasks and lost some they previously solved.",
+    "summary": "This recursive self-improvement evaluation follows 16 evolved agent harnesses across banking and coding tasks. Every harness solved new tasks and lost some its starting version could solve.",
     "authors": "<strong>Xiaobo Wang*</strong>, Zimu Wang*, Siyu Ye*, Jiaqi Li*, Min Tang, Jun Bai, Yuling Shi, Ruobing Wang, Jingjing Zhang, Chaofan Wang, Kai Wu, Mengnan Qi, Kai Cai, Xiaodong Gu, Qi Liu, Zilong Zheng",
     "type": "preprint",
     "isFirstAuthor": true,
