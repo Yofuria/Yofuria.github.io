@@ -1,7 +1,7 @@
 [
   {
     "title": "RSIHub: A Composable Framework for Agent-Evolution Methods",
-    "summary": "RSIHub compares agent-evolution methods under the same evaluator and tracks which changes to prompts, tools, or orchestration transfer to held-out tasks.",
+    "summary": "RSIHub compares methods for recursive self-improvement (RSI) under a shared evaluator and tracks which changes to agent prompts, tools, or orchestration transfer to held-out tasks.",
     "authors": "Zimu Wang*, <strong>Xiaobo Wang*</strong>, Siyu Ye*, Jiaqi Li*, Silin Chen, Yuling Shi, Ruobing Wang, Jingjing Zhang, Chaofan Wang, Kai Wu, Mengnan Qi, Kai Cai, Xiaodong Gu, Zilong Zheng",
     "type": "accepted",
     "isFirstAuthor": true,
@@ -54,7 +54,7 @@
   },
   {
     "title": "Beneath the Surface: What We Overlook When We Talk About Agent Evolution",
-    "summary": "Across 16 evolved agent harnesses, each solved some new tasks and lost some it previously solved. The study traces these trade-offs across banking and coding tasks.",
+    "summary": "This task-level RSI evaluation measures reliability, cost, and transfer across banking and coding tasks. All 16 evolved agent harnesses solved some new tasks and lost some they previously solved.",
     "authors": "<strong>Xiaobo Wang*</strong>, Zimu Wang*, Siyu Ye*, Jiaqi Li*, Min Tang, Jun Bai, Yuling Shi, Ruobing Wang, Jingjing Zhang, Chaofan Wang, Kai Wu, Mengnan Qi, Kai Cai, Xiaodong Gu, Qi Liu, Zilong Zheng",
     "type": "preprint",
     "isFirstAuthor": true,

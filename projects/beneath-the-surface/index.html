@@ -23,8 +23,8 @@
   <meta name="citation_author" content="Zilong Zheng">
   <meta name="citation_publication_date" content="2026/11/05">
   <meta name="citation_doi" content="10.48550/arXiv.2611.07624">
-  <title>Beneath the Surface: What We Overlook When We Talk About Agent Evolution</title>
-  <meta name="description" content="A task-by-task study of what evolving language-model agents gain, what they lose, and how EvoAudit uses those observations to improve the next generation.">
+  <title>Beneath the Surface | RSI Evaluation for Agent Harnesses</title>
+  <meta name="description" content="A task-level RSI evaluation of language-model agents measures gains and regressions after harness evolution, deployment cost, and transfer to new tasks.">
   <link rel="canonical" href="https://yofuria.github.io/projects/beneath-the-surface/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Beneath the Surface: What We Overlook When We Talk About Agent Evolution">
@@ -111,9 +111,10 @@
             </div>
           </header>
 
-          <section class="ah-section">
-            <h2>What can a higher score hide?</h2>
-            <p>Consider a banking agent built with MiniSWE. After HyperAgents evolved its harness, the agent’s average success rate on τ³-Banking rose from 27.4% to 32.6%. Looking at which tasks it solved tells a fuller story.</p>
+          <section class="ah-section" id="rsi-evaluation">
+            <h2>RSI evaluation at the task level</h2>
+            <p>When an agent’s score rises after its harness evolves, what has improved? We evaluate recursive self-improvement (RSI) by tracking which tasks each agent can solve before and after evolution. Repeated trials measure reliability, while held-out tasks test whether gains transfer.</p>
+            <p>For example, after HyperAgents evolved a MiniSWE harness, its average success rate on τ³-Banking rose from 27.4% to 32.6%. That increase included both gains and regressions.</p>
             <dl class="coverage-example">
               <div><dt>Average success gain</dt><dd>+5.2 <abbr title="percentage points">pp</abbr></dd></div>
               <div><dt>Newly covered tasks</dt><dd>13</dd></div>
