@@ -1,6 +1,6 @@
 # Xiaobo Wang's personal website
 
-[Homepage](https://yofuria.github.io/) · [All publications](https://yofuria.github.io/pages/all-publications.html) · [All news](https://yofuria.github.io/pages/all-news.html) · [SAVE](https://yofuria.github.io/projects/save/)
+[Homepage](https://xiaobowang.com/) · [All publications](https://xiaobowang.com/pages/all-publications.html) · [All news](https://xiaobowang.com/pages/all-news.html) · [SAVE](https://xiaobowang.com/projects/save/)
 
 A static academic website with a single-column layout, built with HTML, CSS, JavaScript, and JSON. GitHub Pages publishes the root of the `main` branch. [中文维护说明](docs/README-zh.md).
 

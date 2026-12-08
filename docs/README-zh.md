@@ -1,6 +1,6 @@
 # Xiaobo Wang 个人主页维护说明
 
-[主页](https://yofuria.github.io/) · [全部论文](https://yofuria.github.io/pages/all-publications.html) · [全部动态](https://yofuria.github.io/pages/all-news.html) · [SAVE 项目页](https://yofuria.github.io/projects/save/)
+[主页](https://xiaobowang.com/) · [全部论文](https://xiaobowang.com/pages/all-publications.html) · [全部动态](https://xiaobowang.com/pages/all-news.html) · [SAVE 项目页](https://xiaobowang.com/projects/save/)
 
 网站使用 HTML、CSS、JavaScript 和 JSON，四个页面共用简洁单栏样式。GitHub Pages 从 `main` 分支的根目录发布。[English documentation](../README.md)。
 
