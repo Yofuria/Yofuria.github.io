@@ -30,8 +30,15 @@ jobs:
       - name: Test citation parsing and failure handling
         run: python3 -m unittest discover -s google_scholar_crawler -p 'test_*.py' -v
 
+      - name: Load previous citing lists
+        uses: actions/checkout@v4
+        with:
+          ref: google-scholar-stats
+          path: google_scholar_crawler/previous
+          persist-credentials: false
+
       - name: Crawl Google Scholar
-        timeout-minutes: 4
+        timeout-minutes: 9
         env:
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}

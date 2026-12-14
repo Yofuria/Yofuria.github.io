@@ -17,6 +17,7 @@ from urllib.request import Request, urlopen
 
 from bs4 import BeautifulSoup
 from scholarly.author_parser import AuthorParser
+from citing_works import add_citing_works
 
 OUT_DIR = "results"
 SCHOLAR_USER_AGENT = (
@@ -221,6 +222,11 @@ def main():
         scraperapi_key=os.environ.get("SCRAPERAPI_KEY"),
     )
     author.setdefault("updated", datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    try:
+        add_citing_works(author, os.environ.get("SERPAPI_KEY"), fetch_page)
+    except (RuntimeError, OSError, ValueError, TypeError, KeyError, AttributeError) as error:
+        # Errors can contain authenticated URLs. Keep the valid author summary.
+        print(f"::warning::Citing lists incomplete ({type(error).__name__}).", file=sys.stderr)
 
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(os.path.join(OUT_DIR, "gs_data.json"), "w") as f:
