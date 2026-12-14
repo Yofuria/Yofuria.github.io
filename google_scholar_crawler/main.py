@@ -222,11 +222,12 @@ def main():
         scraperapi_key=os.environ.get("SCRAPERAPI_KEY"),
     )
     author.setdefault("updated", datetime.now(timezone.utc).isoformat(timespec="seconds"))
-    try:
-        add_citing_works(author, os.environ.get("SERPAPI_KEY"), fetch_page)
-    except (RuntimeError, OSError, ValueError, TypeError, KeyError, AttributeError) as error:
-        # Errors can contain authenticated URLs. Keep the valid author summary.
-        print(f"::warning::Citing lists incomplete ({type(error).__name__}).", file=sys.stderr)
+    if os.environ.get("CITEBEAT_ENABLED") == "true":
+        try:
+            add_citing_works(author, os.environ.get("SERPAPI_KEY"), fetch_page)
+        except (RuntimeError, OSError, ValueError, TypeError, KeyError, AttributeError) as error:
+            # Errors can contain authenticated URLs. Keep the valid author summary.
+            print(f"::warning::Citing lists incomplete ({type(error).__name__}).", file=sys.stderr)
 
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(os.path.join(OUT_DIR, "gs_data.json"), "w") as f:
