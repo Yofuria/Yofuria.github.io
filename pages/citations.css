@@ -1,0 +1,75 @@
+#citations { font-variant-numeric: tabular-nums; }
+#citations [hidden] { display: none !important; }
+#citations :focus-visible { outline: 2px solid var(--ah-link); outline-offset: 3px; }
+#citations button, #citations select, #citations input {
+    border: none;
+    color: var(--ah-link);
+    font: inherit;
+    font-size: 13px;
+    background: transparent;
+    padding: 6px 0;
+    cursor: pointer;
+}
+#citations button:hover { text-decoration: underline; text-underline-offset: 3px; }
+#citations select, #citations input[type="date"] {
+    padding: 5px 8px;
+    border: 1px solid var(--ah-rule);
+    border-radius: 5px;
+    background: var(--ah-paper);
+    color: var(--ah-ink);
+}
+#citations .report-heading, #citations .controls, #citations figcaption,
+#citations #range, #citations .exports, #citations #sources {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+}
+#citations .exports { gap: 14px; }
+#citations .controls { margin-top: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--ah-rule); }
+#citations #sources button { color: var(--ah-muted); border-bottom: 2px solid transparent; }
+#citations #sources button[aria-pressed="true"] { color: var(--ah-ink); border-color: var(--ah-link); }
+#citations #sources button:hover { text-decoration: none; color: var(--ah-link); }
+#citations #range { justify-content: flex-end; padding-top: 12px; font-size: 13px; }
+#citations .summary { display: flex; gap: clamp(20px, 7vw, 80px); margin: 20px 0 8px; }
+#citations dt { font-size: 13px; color: var(--ah-muted); }
+#citations dd { margin: 0; font-size: 28px; line-height: 1.4; }
+#citations .increase, #citations .summary div:nth-child(2) dd { color: var(--ah-link); }
+#citations figure { margin: 0 0 16px; position: relative; }
+#citations canvas { display: block; width: 100%; height: 212px; }
+#citations #scrubber {
+    position: absolute;
+    inset: 0 0 auto;
+    width: 100%;
+    height: 212px;
+    opacity: 0;
+    margin: 0;
+    cursor: crosshair;
+    touch-action: pan-y;
+}
+#citations figure:has(input:focus-visible) canvas { outline: 1px solid var(--ah-link); }
+#citations #method, #citations #baseline-note, #citations #updated,
+#citations figcaption, #citations #notice, #citations #status { color: var(--ah-muted); font-size: 13px; }
+#citations section { margin-top: 28px; }
+#citations #paper-heading { margin-bottom: 4px; }
+#citations table { width: 100%; font-size: 14px; border-collapse: collapse; margin-top: 12px; }
+#citations th, #citations td { padding: 12px 0; text-align: right; border-bottom: 1px solid var(--ah-rule); }
+#citations th { font-size: 12px; color: var(--ah-muted); font-weight: 500; }
+#citations tr > :first-child { text-align: left; }
+#citations tr > :not(:first-child) { white-space: nowrap; padding-left: 22px; width: 12%; }
+#academic-homepage #citations td a { color: var(--ah-ink); }
+#citations #updated { margin-top: 18px; }
+@media (max-width: 600px) {
+    #citations .controls { gap: 14px; }
+    #citations #sources { width: 100%; gap: 3px 8px; }
+    #citations #sources button { font-size: 12px; }
+    #citations #range { justify-content: flex-start; }
+    #citations .summary { justify-content: space-between; gap: 5px; }
+    #citations dd { font-size: 23px; }
+    #citations dt { font-size: 12px; }
+    #citations tr > :not(:first-child) { padding-left: 9px; }
+    #citations table { font-size: 13px; }
+    #citations figcaption { gap: 0 8px; }
+    #citations .report-heading { gap: 0 12px; }
+}
