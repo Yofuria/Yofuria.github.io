@@ -100,7 +100,6 @@
     "thumbnail": "assets/publications/save/thumb.png",
     "tags": [
       { "text": "Paper", "link": "https://arxiv.org/abs/2605.30888" },
-      { "text": "Project Page", "link": "projects/save/" },
       { "text": "Data", "link": "https://huggingface.co/collections/Yofuria/save" }
     ]
   },

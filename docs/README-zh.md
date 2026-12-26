@@ -1,6 +1,6 @@
 # Xiaobo Wang 个人主页维护说明
 
-[主页](https://xiaobowang.com/) · [全部论文](https://xiaobowang.com/pages/all-publications.html) · [全部动态](https://xiaobowang.com/pages/all-news.html) · [SAVE 项目页](https://xiaobowang.com/projects/save/)
+[主页](https://xiaobowang.com/) · [全部论文](https://xiaobowang.com/pages/all-publications.html) · [全部动态](https://xiaobowang.com/pages/all-news.html) · [Beneath the Surface 项目页](https://xiaobowang.com/projects/beneath-the-surface/)
 
 网站使用 HTML、CSS、JavaScript 和 JSON，四个页面共用简洁单栏样式。GitHub Pages 从 `main` 分支的根目录发布。[English documentation](../README.md)。
 
@@ -13,7 +13,7 @@
 | `data/news.json` | 按时间从新到旧排列的动态；首页显示前三条，完整动态页显示全部 |
 | `pages/all-publications.html` | 完整论文列表和筛选入口，论文内容从 JSON 加载 |
 | `pages/all-news.html` | 完整动态页，内容从 JSON 加载 |
-| `projects/save/index.html` | SAVE 项目介绍、示意图、摘要、方法说明、资源链接和 BibTeX |
+| `projects/beneath-the-surface/index.html` | Beneath the Surface 项目介绍、示意图、实验结果、资源链接和 BibTeX |
 | `homepage.css` | 四个页面共用的布局和样式 |
 | `script.js` | 共用的数据加载、论文筛选、链接处理和年份更新 |
 | `assets/`、`images/` | 头像、机构 logo、论文资源和网站图标 |
@@ -28,7 +28,7 @@
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-打开[本地预览](http://127.0.0.1:8000/)，检查主页、两个列表页和 SAVE 项目页的桌面及手机布局，同时确认论文筛选、返回链接和图片加载正常。
+打开[本地预览](http://127.0.0.1:8000/)，检查主页、两个列表页和 Beneath the Surface 项目页的桌面及手机布局，同时确认论文筛选、返回链接和图片加载正常。
 
 ## 发布
 

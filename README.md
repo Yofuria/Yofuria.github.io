@@ -1,6 +1,6 @@
 # Xiaobo Wang's personal website
 
-[Homepage](https://xiaobowang.com/) · [All publications](https://xiaobowang.com/pages/all-publications.html) · [All news](https://xiaobowang.com/pages/all-news.html) · [SAVE](https://xiaobowang.com/projects/save/)
+[Homepage](https://xiaobowang.com/) · [All publications](https://xiaobowang.com/pages/all-publications.html) · [All news](https://xiaobowang.com/pages/all-news.html) · [Beneath the Surface](https://xiaobowang.com/projects/beneath-the-surface/)
 
 A static academic website with a single-column layout, built with HTML, CSS, JavaScript, and JSON. GitHub Pages publishes the root of the `main` branch. [中文维护说明](docs/README-zh.md).
 
@@ -13,7 +13,7 @@ A static academic website with a single-column layout, built with HTML, CSS, Jav
 | `data/news.json` | News in newest-first order; the homepage shows the first three items and the news archive shows every item |
 | `pages/all-publications.html` | Full publication list and filters; entries are generated from the publication JSON |
 | `pages/all-news.html` | Full news archive; entries are generated from the news JSON |
-| `projects/save/index.html` | SAVE project description, figure, abstract, method, resource links, and BibTeX |
+| `projects/beneath-the-surface/index.html` | Beneath the Surface project page, figures, results, links, and BibTeX |
 | `homepage.css` | Shared layout and styling for all four pages |
 | `script.js` | Shared JSON loading, publication filters, links, and current year |
 | `assets/`, `images/` | Profile image, institution logos, publication assets, and favicons |
@@ -28,7 +28,7 @@ No build step or Jekyll installation is needed. From the repository directory:
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [the local preview](http://127.0.0.1:8000/). Check the homepage, both archives, and the SAVE page at desktop and mobile widths. Publication filters and return links should work, and images should load.
+Open [the local preview](http://127.0.0.1:8000/). Check the homepage, both archives, and the Beneath the Surface page at desktop and mobile widths. Publication filters and return links should work, and images should load.
 
 ## Publish
 
